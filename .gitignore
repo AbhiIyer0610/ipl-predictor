@@ -1,0 +1,17 @@
+# virtual env and IDE
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# secrets
+.env
+
+# data and models are downloaded, never committed
+data/*
+!data/.gitkeep
+*.parquet
+*.duckdb
+*.gguf
+*.safetensors
