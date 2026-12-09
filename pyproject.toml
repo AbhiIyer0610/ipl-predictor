@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipl-predictor"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []  # runtime packages stay in requirements.txt for now
+
+[tool.setuptools.packages.find]
+where = ["src"]  # our code lives in src/
