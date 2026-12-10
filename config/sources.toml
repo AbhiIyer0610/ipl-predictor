@@ -1,0 +1,61 @@
+# One block per source. trust: 1 = official, 2 = reputable news, 3 = other.
+# Only facts (names, purses, base prices) are extracted, never article text.
+
+# --- Retained players and purses ---
+[[source]]
+id = "retained_oneindia"
+url = "https://www.oneindia.com/sports/cricket/ipl-2027-retained-players-list-full-squads-of-all-10-teams-and-remaining-purse-8262435.html"
+kind = "retained"
+trust = 2
+poll_minutes = 360
+
+[[source]]
+id = "retained_mykhel"
+url = "https://www.mykhel.com/cricket/ipl-2027-retention-list-full-list-of-players-retained-by-teams-ahead-of-mini-auction-459329.html"
+kind = "retained"
+trust = 2
+poll_minutes = 360
+
+# --- Released players ---
+[[source]]
+id = "released_oneindia"
+url = "https://www.oneindia.com/sports/cricket/ipl-2027-retention-list-full-team-wise-list-of-players-released-by-all-10-teams-8262257.html"
+kind = "released"
+trust = 2
+poll_minutes = 360
+
+[[source]]
+id = "released_mykhel"
+url = "https://www.mykhel.com/cricket/ipl-2027-release-list-full-list-of-players-offloaded-by-teams-ahead-of-mini-auction-459303.html"
+kind = "released"
+trust = 2
+poll_minutes = 360
+
+[[source]]
+id = "retained_released_wisden"
+url = "https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-retention-list-full-list-retained-released"
+kind = "retained_released"
+trust = 2
+poll_minutes = 360
+
+# --- Auction pool and base prices ---
+[[source]]
+id = "pool_bjsports"
+url = "https://www.bjsports.live/latest-news-en/ipl-2027-auction-full-list-of-shortlisted-players-and-their-base-prices"
+kind = "pool"
+trust = 2
+poll_minutes = 180
+
+[[source]]
+id = "pool_khelnow"
+url = "https://khelnow.com/cricket/ipl-2027-auction-players-shortlisted-202612"
+kind = "pool"
+trust = 2
+poll_minutes = 180
+
+[[source]]
+id = "pool_esquire"
+url = "https://www.esquireindia.co.in/culture/sports/ipl-2027-auction-players-list-full-list-of-282-players-sets-categories-age-and-base-prices"
+kind = "pool"
+trust = 2
+poll_minutes = 180
